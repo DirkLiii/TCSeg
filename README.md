@@ -80,13 +80,7 @@ python codes/train_TCSeg.py --dataset_name LA --labelnum 8 --seed 1111 --gpu 0
 
 ## Evaluation
 
-Run evaluation from the repository root. The default checkpoint path corresponds to the dataset, seed, and label count passed on the command line:
-
-```bash
-python codes/test_3d.py --dataset_name LA --labelnum 8 --seed 1111 --gpu 0
-```
-
-To evaluate a specific checkpoint file:
+Run evaluation from the repository root. The checkpoint path corresponds to the dataset; you can also modify the default values in the code to switch the evaluation target accordingly.
 
 ```bash
 python codes/test_3d.py --gpu 0
